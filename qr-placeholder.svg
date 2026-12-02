@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="qr-title qr-desc">
+  <title id="qr-title">QR code placeholder for @TBC_HANDLE on Instagram</title>
+  <desc id="qr-desc">Placeholder graphic for assets/qr-instagram.png until the Instagram handle is confirmed.</desc>
+  <rect width="240" height="240" rx="16" fill="#FFFFFF" stroke="#6C2BD9" stroke-width="4"/>
+  <!-- Corner finder squares (stylized placeholder) -->
+  <rect x="24" y="24" width="52" height="52" rx="6" fill="none" stroke="#1A1033" stroke-width="8"/>
+  <rect x="38" y="38" width="24" height="24" rx="2" fill="#6C2BD9"/>
+  <rect x="164" y="24" width="52" height="52" rx="6" fill="none" stroke="#1A1033" stroke-width="8"/>
+  <rect x="178" y="38" width="24" height="24" rx="2" fill="#6C2BD9"/>
+  <rect x="24" y="164" width="52" height="52" rx="6" fill="none" stroke="#1A1033" stroke-width="8"/>
+  <rect x="38" y="178" width="24" height="24" rx="2" fill="#6C2BD9"/>
+  <!-- Decorative center badge -->
+  <rect x="92" y="92" width="56" height="56" rx="12" fill="#FF3D81"/>
+  <text x="120" y="117" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="800">QR</text>
+  <text x="120" y="134" text-anchor="middle" fill="#FFF8F0" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="700">TBC</text>
+  <!-- Placeholder label -->
+  <text x="120" y="202" text-anchor="middle" fill="#1A1033" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="700">qr-instagram.png</text>
+  <text x="120" y="216" text-anchor="middle" fill="#6C2BD9" font-family="system-ui, -apple-system, sans-serif" font-size="9">Generate after handle set</text>
+</svg>
